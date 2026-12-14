@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leer La distinción</title>
+<meta name="claude:search" content="Guía interactiva para leer La distinción de Pierre Bourdieu capítulo por capítulo, con la edición de Taurus abierta al lado. Tiene un mapa del libro con recorridos y plan por semanas, guías para antes, durante y después de cada capítulo, glosario con fichas de repaso, esquemas interactivos del espacio social y del habitus, contexto francés y debates. Diseño en blanco, negro y rojo, como un cuaderno de estudio universitario o una guía de lectura.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#ececec);--sub:light-dark(#575757,#aaaaaa);
+--line:light-dark(#d6d6d6,#363636);--zone:light-dark(#f1f1f1,#1c1c1c);--red:light-dark(#c4161c,#ff6a61);
+--redz:light-dark(#fbeceb,#331816);--band:light-dark(#141414,#050505);
+--p1:light-dark(#141414,#e4e4e4);--p2:light-dark(#3d3d3d,#b9b9b9);--p3:light-dark(#5f5f5f,#8e8e8e);--p4:light-dark(#8c8c8c,#5c5c5c);
+--pi:light-dark(#ffffff,#121212);
+--sans:"Jost",system-ui,"Segoe UI",sans-serif;--serif:"Source Serif 4",Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);overflow-x:clip}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.scroll{overflow-x:auto}
+
+/* Banda superior */
+.top{background:var(--band);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding-block:14px 0}
+.marca{font:600 21px/1.1 var(--sans);text-decoration:none;color:#fff;margin-right:auto;padding-block:6px}
+.marca i{font-weight:500}
+.marca small{display:block;font:400 14px/1.3 var(--sans);color:#bdbdbd;margin-top:2px}
+.claude{display:flex;gap:6px;align-items:center;--claude-color:#fff;--claude-background:transparent}
+nav.secciones{flex-basis:100%;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:6px}
+nav.secciones a{flex:none;font:500 16px/1 var(--sans);color:#d9d9d9;text-decoration:none;padding:14px 12px 12px;border-bottom:3px solid transparent;min-height:44px}
+nav.secciones a:hover{color:#fff}
+nav.secciones a[aria-current=page]{color:#fff;border-bottom-color:#fff}
+
+/* Tipografía general */
+h1,h2,h3,h4{font-family:var(--sans);margin:0;letter-spacing:-.005em}
+h1{font-weight:600;font-size:clamp(32px,5vw,50px);line-height:1.05}
+h2{font-weight:600;font-size:clamp(24px,3.2vw,32px);line-height:1.1}
+h3{font-weight:600;font-size:20px;line-height:1.25;margin:28px 0 10px}
+h4{font-weight:600;font-size:17px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.3em}
+li{margin-bottom:6px}
+.sans{font-family:var(--sans)}
+.sub{color:var(--sub)}
+.et{font:500 14px/1.3 var(--sans);color:var(--sub);margin:0 0 6px}
+.pg{font:600 15px/1.3 var(--sans);color:var(--red);white-space:nowrap}
+.lead{font-size:20px;line-height:1.5}
+.band{padding-block:clamp(24px,4vw,56px)}
+.zona{background:var(--zone)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 48px;align-items:start}
+.cargando{font:500 18px var(--sans);padding:60px 0}
+
+/* Controles */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:1.5px solid var(--ink);background:transparent;border-radius:4px;font:500 16px/1.2 var(--sans);cursor:pointer;text-decoration:none;text-align:center}
+.btn:hover{background:var(--zone)}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.pri:hover{opacity:.88}
+.btn[disabled]{opacity:.45;cursor:default}
+.btn.chico{min-height:44px;padding:6px 12px;font-size:15px;border-width:1px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);background:var(--bg);border-radius:4px;font:500 16px/1.2 var(--sans);cursor:pointer;text-align:left}
+.seg button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.seg button small{display:block;font-size:14px;font-weight:400;opacity:.8}
+textarea,input[type=search],input[type=text]{width:100%;font:16px/1.5 var(--serif);padding:10px 12px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg)}
+textarea{min-height:104px;resize:vertical}
+textarea:focus,input:focus{border-color:var(--ink);outline:none}
+label.check{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:500 16px var(--sans);cursor:pointer}
+label.check input{width:22px;height:22px;accent-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:22px;background:var(--bg);font:500 15px/1.2 var(--sans);cursor:pointer;text-decoration:none}
+button.chip{color:var(--ink);min-height:44px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h3.grupo-ctx{margin:30px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.chip:hover{border-color:var(--ink)}
+.chip .flecha{margin-left:6px;color:var(--red)}
+span.chip.suelto{min-height:32px;padding:3px 10px;border-color:transparent;background:var(--zone);color:var(--sub);cursor:default}
+span.chip.suelto:hover{border-color:transparent}
+.num{font:600 clamp(36px,5vw,48px)/1 var(--sans)}
+.numrow{display:flex;flex-wrap:wrap;gap:8px 36px;margin:14px 0 8px}
+.numrow .et{margin-top:4px}
+details>summary{cursor:pointer;font:500 16px/1.3 var(--sans);min-height:44px;display:flex;align-items:center;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";display:inline-block;width:1.2em;font-weight:600}
+details[open]>summary::before{content:"−"}
+.aviso{font:400 15px/1.45 var(--sans);color:var(--sub)}
+
+/* Tira del libro */
+.tira-partes{display:flex;gap:3px;margin-top:22px}
+.tira-partes>span{font:500 14px/1.25 var(--sans);color:var(--sub);border-top:2px solid var(--ink);padding-top:6px;overflow:hidden}
+.tira-partes b{font-weight:600;color:var(--ink)}
+.tira{display:flex;gap:3px;height:clamp(150px,24vw,300px);margin-top:8px}
+.blq{position:relative;display:block;text-decoration:none;color:var(--pi);background:var(--p1);border-radius:2px;overflow:hidden;min-width:18px}
+.blq.p2{background:var(--p2)}.blq.p3{background:var(--p3)}.blq.p4{background:var(--p4);color:var(--ink)}
+.blq .n{position:absolute;left:6px;top:6px;font:600 clamp(16px,2vw,24px)/1 var(--sans)}
+.blq .tt{position:absolute;left:6px;right:4px;top:clamp(30px,3.6vw,40px);font:500 14px/1.2 var(--sans);opacity:.9}
+.blq .hecho{position:absolute;left:6px;bottom:18px;font:500 14px/1 var(--sans)}
+.blq .rr{position:absolute;bottom:0;height:14px;background:var(--red);border-top:3px solid var(--pi);box-sizing:border-box}
+.blq:hover,.blq:focus-visible,.blq.sel{outline:3px solid var(--red);outline-offset:-3px}
+.tira-pags{display:flex;justify-content:space-between;font:500 14px var(--sans);color:var(--sub);margin-top:6px}
+.leyenda{display:flex;align-items:center;gap:8px;font:400 15px/1.3 var(--sans);color:var(--sub);margin-top:4px}
+.leyenda i{display:inline-block;width:28px;height:14px;background:var(--red);border-top:3px solid var(--p1);box-sizing:border-box}
+.capt{border-top:1px solid var(--line);margin-top:14px;padding-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:end}
+.capt h3{margin:0 0 4px}
+.blq.estrecho .tt{display:none}
+@media(max-width:760px){.blq .tt{display:none}.tira-partes .larga{display:none}}
+
+/* Tablas de recorrido */
+.filas{border-top:1px solid var(--line)}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.fila .seg button{padding:6px 10px;font-size:15px}
+.semana{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.semana b{font:600 16px var(--sans)}
+.semana ul{list-style:none;padding:0;margin:0}
+.semana li{margin:0 0 2px;font-size:16px}
+.stepper{display:inline-flex;align-items:center;gap:10px;font:500 17px var(--sans)}
+.stepper button{width:44px;height:44px;border:1.5px solid var(--ink);background:var(--bg);border-radius:4px;font:600 20px var(--sans);cursor:pointer}
+.tarjeta{border:1.5px solid var(--ink);border-radius:4px;padding:18px 20px}
+.tarjeta h3{margin-top:0}
+
+/* Lista de capítulos */
+.parte-t{font:600 15px/1.3 var(--sans);color:var(--sub);margin:30px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.caprow{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.caprow:hover h3{text-decoration:underline}
+.caprow .cn{font:600 28px/1 var(--sans)}
+.caprow h3{margin:0 0 4px;font-size:21px}
+.caprow p{margin:0;color:var(--sub);font-size:16px}
+.estado{font:500 14px/1.2 var(--sans);padding:5px 10px;border-radius:14px;border:1px solid var(--line);white-space:nowrap;align-self:start}
+.estado.leyendo{border-color:var(--ink)}
+.estado.leido{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* Capítulo */
+.cab-cap{padding-block:clamp(22px,3.5vw,44px) 0}
+.migas{font:500 15px var(--sans);color:var(--sub);margin-bottom:10px}
+.migas a{color:var(--sub)}
+.meta{font:500 16px var(--sans);color:var(--sub);margin:12px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px}
+.pregunta{font:italic 400 clamp(22px,2.8vw,30px)/1.35 var(--serif);margin:26px 0 6px;max-width:44em}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-top:26px;overflow-x:auto}
+.tabs button{flex:none;min-height:48px;padding:10px 18px;border:0;border-radius:4px 4px 0 0;background:transparent;font:500 17px var(--sans);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.lectura{max-width:46em}
+.consejos li{margin-bottom:10px}
+.minima{list-style:none;padding:0}
+.minima li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.secs{list-style:none;padding:0;margin:8px 0 0}
+.sec{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:0 20px;padding:22px 0;border-top:1px solid var(--line);margin:0}
+.sec.n2 .cuerpo{padding-left:16px;border-left:2px solid var(--line)}
+.sec.n2 h3{font-size:18px;font-weight:500}
+.sec h3{margin:0 0 2px}
+.sec .cuerpo>p,.sec .cuerpo li{max-width:46em}
+.pasos{padding-left:1.2em}
+.evid{background:var(--zone);border-radius:4px;padding:14px 16px;margin:12px 0;max-width:46em}
+.evid p{font-size:16px}
+.trampa{border-left:3px solid var(--ink);padding:2px 0 2px 14px;margin:14px 0;max-width:46em}
+.trampa p{font-size:16px}
+dl.ctx{margin:12px 0;max-width:46em;font-size:16px}
+dl.ctx dt{font:600 16px var(--sans)}
+dl.ctx dd{margin:0 0 8px}
+.acciones{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:10px}
+.nota{margin-top:8px;max-width:46em}
+.progreso{font:500 15px var(--sans);color:var(--sub)}
+.barra{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px;max-width:260px}
+.barra i{display:block;height:100%;background:var(--ink)}
+.preg{padding:18px 0;border-top:1px solid var(--line);max-width:46em}
+.preg .q{font-size:18px;margin-bottom:4px}
+.busca{font:500 15px var(--sans);color:var(--sub);margin-bottom:10px}
+.esperada{background:var(--zone);padding:12px 14px;border-radius:4px;margin-top:6px}
+.ops{display:grid;gap:6px;margin:10px 0}
+.op{display:block;width:100%;text-align:left;min-height:44px;padding:10px 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);font:16px/1.4 var(--serif);cursor:pointer}
+.op:hover{border-color:var(--ink)}
+.op.bien{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.op.mal{border-style:dashed;color:var(--sub);text-decoration:line-through}
+.fb{font-size:16px;padding:10px 14px;border-left:3px solid var(--ink);margin:6px 0}
+.tutor{border:1.5px solid var(--ink);border-radius:4px;padding:16px 18px;margin:16px 0;max-width:46em}
+.tutor h3{margin-top:0}
+.respuesta{white-space:pre-wrap;background:var(--zone);padding:14px 16px;border-radius:4px;margin-top:12px;font-size:16px}
+.cierre{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 10px;padding-top:22px;border-top:2px solid var(--ink)}
+.solo-tutor{display:none}
+body.con-tutor .solo-tutor{display:block}
+body.con-tutor .sin-tutor{display:none}
+
+/* Conceptos */
+.glos{display:grid;grid-template-columns:minmax(220px,320px) minmax(0,1fr);gap:28px;align-items:start}
+.glos-lista{list-style:none;padding:0;margin:10px 0 0;max-height:70vh;overflow:auto;border-top:1px solid var(--line)}
+.glos-lista li{margin:0}
+.glos-lista a{display:flex;justify-content:space-between;gap:8px;padding:10px 6px;min-height:44px;border-bottom:1px solid var(--line);text-decoration:none;font:500 16px/1.25 var(--sans)}
+.glos-lista a[aria-current=true]{background:var(--ink);color:var(--bg)}
+.glos-lista small{color:inherit;opacity:.65;font-weight:400}
+.def h2{margin-bottom:12px}
+.apar{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 16px}
+.apar p{margin:0;font-size:16px}
+.ficha{max-width:640px;margin:20px auto;border:2px solid var(--ink);border-radius:6px;padding:clamp(20px,4vw,40px);text-align:center}
+.ficha .term{font:600 clamp(28px,4vw,40px)/1.1 var(--sans);margin:10px 0 18px}
+.ficha .resp{text-align:left;border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+@media(max-width:760px){.glos{grid-template-columns:1fr}.glos-lista{max-height:42vh}}
+
+/* Esquemas */
+.plano-caja{position:relative;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+svg.plano{display:block;width:100%;height:520px;font-family:var(--sans)}
+svg .eje{stroke:var(--ink);stroke-width:1.5}
+svg .ejet{fill:var(--sub);font:500 14px var(--sans)}
+svg .pos rect{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+svg .pos text{fill:var(--ink);font:600 13px var(--sans);letter-spacing:.02em}
+svg .pra text{fill:var(--red);font:italic 400 14px var(--sans)}
+svg .dat text{fill:var(--sub);font:400 13px var(--sans)}
+svg.chico .pos text{font-size:10.5px;letter-spacing:0}
+svg.chico .pra text{font-size:12px}
+svg.chico .dat text{font-size:11px}
+svg .pos circle{fill:var(--ink)}
+svg line.guia{stroke:var(--ink);stroke-width:1}
+svg g.it{cursor:pointer}
+svg g.it.sel text{text-decoration:underline}
+svg g.it.sel rect{stroke:var(--red);stroke-width:2.5}
+svg g.oculto{display:none}
+svg g.tenue{opacity:.18}
+.info{border-top:2px solid var(--ink);padding-top:12px;margin-top:14px;min-height:96px}
+.pasoslee{counter-reset:p;list-style:none;padding:0}
+.pasoslee li{counter-increment:p;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;margin-bottom:10px}
+.pasoslee li::before{content:counter(p);font:600 18px/1.4 var(--sans)}
+.hab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;align-items:center;margin:18px 0}
+.hab .col{display:grid;gap:12px}
+.caja{position:relative;border:1.5px solid var(--ink);border-radius:4px;padding:12px;background:var(--bg);font:500 15px/1.3 var(--sans);text-align:left;min-height:64px;cursor:pointer}
+.caja.circ{border-radius:50%;aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:14px}
+.caja[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hab .col:not(:last-child)::after{content:"→";position:absolute}
+.hab .col{position:relative}
+.hab .col:not(:last-child)::after{right:-22px;top:50%;transform:translateY(-50%);font:600 20px var(--sans)}
+.hab.dos{opacity:.55}
+@media(max-width:760px){.hab{grid-template-columns:1fr;gap:28px}.hab .col:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-26px;transform:none}}
+
+/* Debates y contexto */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.card{border-top:2px solid var(--ink);padding-top:12px}
+.card p{font-size:16px}
+.card .fuentes a{font:400 14px var(--sans);color:var(--sub);word-break:break-all}
+.linea{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:4px 18px;padding:10px 0;border-bottom:1px solid var(--line)}
+.linea b.an{font:600 18px var(--sans)}
+.linea p{margin:0;font-size:16px}
+
+/* Diálogo propio */
+.velo{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px;z-index:20}
+.dlg{background:var(--bg);color:var(--ink);max-width:560px;width:100%;max-height:86vh;overflow:auto;border-radius:6px;padding:22px 24px;border:1px solid var(--line)}
+.dlg h2{font-size:26px;margin-bottom:10px}
+
+footer{border-top:1px solid var(--line);margin-top:48px}
+footer .wrap{padding-block:22px 40px;font:400 15px/1.5 var(--sans);color:var(--sub)}
+.guardado{font:400 14px var(--sans);color:var(--sub)}
+@media(max-width:600px){body{font-size:16px}.sec{grid-template-columns:1fr}.sec .pg{margin-bottom:4px}.caprow{grid-template-columns:3em minmax(0,1fr)}.caprow .estado{grid-column:2}.semana{grid-template-columns:5em minmax(0,1fr)}.semana .sub{grid-column:2}.minima li,.apar,.linea{grid-template-columns:1fr}.capt{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.blq,.btn,.op{transition:background .15s,outline-color .15s}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio">Leer <i>La distinción</i><small>Pierre Bourdieu · edición de Taurus, Madrid, 1998</small></a>
+    <div class="claude"><claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share></div>
+    <nav class="secciones" aria-label="Secciones de la guía">
+      <a href="#inicio">Recorrido</a>
+      <a href="#capitulos">Capítulos</a>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#esquemas">Esquemas</a>
+      <a href="#contexto">Contexto</a>
+      <a href="#debates">Debates</a>
+      <a href="#notas">Mis notas</a>
+    </nav>
+  </div>
+</header>
+<main id="app"><div class="wrap"><p class="cargando" id="cargando">Cargando la guía…</p></div></main>
+<footer><div class="wrap">
+  <p>Guía de lectura independiente de <i>La distinción. Criterio y bases sociales del gusto</i>, de Pierre Bourdieu. Las páginas son las de la edición de Taurus (Madrid, 1998), con traducción de M.ª del Carmen Ruiz de Elvira. La guía no reproduce el libro: lo acompaña. Leé siempre el texto.</p>
+  <p class="guardado" id="guardado">Tus respuestas y notas se guardan en este navegador. Para no perderlas, copialas desde «Mis notas».</p>
+</div></footer>
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const app = $('#app');
+let D = null;
+const POR_ID = {};
+
+/* ---------- Estado de quien lee (navegador) ---------- */
+const KEY = 'leer-distincion-v1';
+let S = { ruta: 'central', propio: {}, ritmo: 15, semanas: 6, caps: {}, fichas: {}, tabs: {}, esquema: 'espacio' };
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) { }
+let tGuardar = null;
+function guardar() {
+  clearTimeout(tGuardar);
+  tGuardar = setTimeout(() => {
+    try { localStorage.setItem(KEY, JSON.stringify(S)); }
+    catch (e) { $('#guardado').textContent = 'Este navegador no deja guardar: copiá tus notas desde «Mis notas» antes de cerrar.'; }
+  }, 350);
+}
+const C = id => (S.caps[id] ||= {});
+const obj = (o, k) => (o[k] ||= {});
+
+/* ---------- Páginas y recorridos ---------- */
+const rango = s => { const m = String(s).match(/(\d+)\s*[-–]\s*(\d+)/); if (m) return [+m[1], +m[2]]; const n = String(s).match(/\d+/); return n ? [+n[0], +n[0]] : null; };
+const npags = r => r ? r[1] - r[0] + 1 : 0;
+const pp = r => r[0] === r[1] ? `p. ${r[0]}` : `pp. ${r[0]}-${r[1]}`;
+const CORTO = { c1a: '1', c1b: '1', conclusion: 'C', postscriptum: 'PS', anexos: 'A' };
+const corto = c => CORTO[c.id] ?? c.id.replace(/^c/, '');
+const PARTE_CLASE = p => /^Primera/.test(p) ? 'p1' : /^Segunda/.test(p) ? 'p2' : /^Tercera/.test(p) ? 'p3' : 'p4';
+const minimos = c => (c.lectura_minima || []).map(x => rango(x.paginas)).filter(Boolean).sort((a, b) => a[0] - b[0]);
+
+const PRESETS = {
+  contacto: { nombre: 'Primer contacto', bajada: 'Las páginas clave del planteo', caps: { c1a: 'min', c2: 'min', c3: 'min', c7: 'min', conclusion: 'min' } },
+  central: { nombre: 'Lo central', bajada: 'El argumento entero, con atajos en lo más largo', caps: { c1a: 'full', c1b: 'min', c2: 'full', c3: 'full', c4: 'min', c5: 'min', c6: 'min', c7: 'full', c8: 'min', conclusion: 'full' } },
+  completo: { nombre: 'El libro entero', bajada: 'De la p. 9 a la 512, sin anexos', caps: null },
+  propio: { nombre: 'Lo que me pidieron', bajada: 'Marcá lo que te dieron en la materia', caps: null },
+};
+function modo(id) {
+  if (S.ruta === 'propio') return S.propio[id] || 'no';
+  if (S.ruta === 'completo') return id === 'anexos' ? 'no' : 'full';
+  return PRESETS[S.ruta].caps[id] || 'no';
+}
+function tramos(c) {
+  const m = modo(c.id);
+  if (m === 'full') return [c.paginas.slice()];
+  if (m === 'min') return minimos(c);
+  return [];
+}
+function recorrido() {
+  const segs = [];
+  D.capitulos.forEach(c => tramos(c).forEach(r => segs.push({ c, r })));
+  const total = segs.reduce((a, s) => a + npags(s.r), 0);
+  return { segs, total };
+}
+const horasN = p => p / (S.ritmo || 15);
+function horas(p) {
+  const h = horasN(p);
+  if (h < 1) return `${Math.max(5, Math.round(h * 12) * 5)} minutos`;
+  const r = h < 10 ? Math.round(h * 2) / 2 : Math.round(h), e = Math.floor(r);
+  return `${e} ${e === 1 ? 'hora' : 'horas'}${r > e ? ' y media' : ''}`;
+}
+const pgs = v => { v = String(v ?? '').trim(); return !v || /^p/i.test(v) ? v : (/[-–]/.test(v) ? 'pp. ' : 'p. ') + v; };
+function plan(segs, total, semanas) {
+  const meta = Math.ceil(total / semanas);
+  const out = []; let cur = [], cnt = 0;
+  segs.forEach(s => {
+    let [a, b] = s.r;
+    while (a <= b) {
+      const cabe = meta - cnt;
+      const fin = Math.min(b, a + cabe - 1);
+      cur.push({ c: s.c, r: [a, fin] }); cnt += fin - a + 1; a = fin + 1;
+      if (cnt >= meta && out.length < semanas - 1) { out.push({ items: cur, n: cnt }); cur = []; cnt = 0; }
+    }
+  });
+  if (cur.length) out.push({ items: cur, n: cnt });
+  return out;
+}
+function siguiente() {
+  const { segs } = recorrido();
+  const s = segs.find(x => (C(x.c.id).estado || '') !== 'leido');
+  return s ? s.c : null;
+}
+
+/* ---------- Vista: Recorrido ---------- */
+function vInicio() {
+  const caps = D.capitulos;
+  const tot = caps.reduce((a, c) => a + npags(c.paginas), 0);
+  const partes = [];
+  caps.forEach(c => { const k = PARTE_CLASE(c.parte); const u = partes[partes.length - 1]; if (u && u.k === k) u.n += npags(c.paginas); else partes.push({ k, n: npags(c.paginas), t: c.parte }); });
+  const NOMBRE_PARTE = { p1: ['I', 'Crítica social del juicio del gusto'], p2: ['II', 'La economía de las prácticas'], p3: ['III', 'Gustos de clase y estilos de vida'], p4: ['Cierre', 'Conclusión, post-scriptum y anexos'] };
+  const { segs, total } = recorrido();
+  const sem = Math.min(Math.max(+S.semanas || 6, 1), 20);
+  const pl = total ? plan(segs, total, sem) : [];
+  const sig = siguiente();
+  const bloques = caps.map(c => {
+    const [a, b] = c.paginas, n = npags(c.paginas);
+    const rr = tramos(c).map(r => `<span class="rr" style="left:${(r[0] - a) / n * 100}%;width:${npags(r) / n * 100}%"></span>`).join('');
+    const est = C(c.id).estado;
+    return `<a class="blq ${PARTE_CLASE(c.parte)}" href="#${c.id}" data-cap="${c.id}" style="flex:${n} 1 0" aria-label="${esc(c.numero + '. ' + c.titulo + ', ' + pp(c.paginas))}">
+      <span class="n">${esc(corto(c))}</span><span class="tt">${esc(c.titulo)}</span>${est === 'leido' ? '<span class="hecho">✓ leído</span>' : est === 'leyendo' ? '<span class="hecho">leyendo</span>' : ''}${rr}</a>`;
+  }).join('');
+  const filasPropio = S.ruta === 'propio' ? `<div class="filas" style="margin-top:14px">${caps.map(c => {
+    const m = S.propio[c.id] || 'no';
+    return `<div class="fila"><div><b class="sans">${esc(c.numero)}</b> · ${esc(c.titulo)} <span class="pg">${pp(c.paginas)}</span></div>
+      <div class="seg" role="group" aria-label="${esc(c.numero)}">${[['no', 'No'], ['min', 'Lo mínimo'], ['full', 'Completo']].map(([k, t]) => `<button data-act="propio" data-cap="${c.id}" data-m="${k}" aria-pressed="${m === k}">${t}</button>`).join('')}</div></div>`;
+  }).join('')}</div>` : '';
+  return `
+  <section class="band"><div class="wrap">
+    <h1>El libro en un vistazo</h1>
+    <p class="lead" style="max-width:40em;margin-top:14px">Una guía para leer <i>La distinción</i> con el libro abierto al lado. Elegí qué vas a leer, armá un plan y usá la guía de cada capítulo antes, durante y después de leer. La guía te dice por dónde entrar y qué buscar; el texto lo leés en el libro.</p>
+    <div class="tira-partes" aria-hidden="true">${partes.map(p => `<span style="flex:${p.n} 1 0"><b>${NOMBRE_PARTE[p.k][0]}</b> <span class="larga">· ${NOMBRE_PARTE[p.k][1]}</span></span>`).join('')}</div>
+    <div class="tira" id="tira">${bloques}</div>
+    <div class="tira-pags"><span>p. 9</span><span>${tot} páginas en total</span><span>p. ${caps[caps.length - 1].paginas[1]}</span></div>
+    <p class="leyenda"><i></i> En rojo, las páginas de tu recorrido. Tocá un capítulo para abrir su guía.</p>
+    <div class="capt" id="capt" aria-live="polite">${captura(sig || caps[0])}</div>
+  </div></section>
+  <section class="band zona"><div class="wrap grid2">
+    <div>
+      <h2>Qué vas a leer</h2>
+      <div class="seg" role="group" aria-label="Recorrido" style="margin-top:16px">${Object.entries(PRESETS).map(([k, p]) => `<button data-act="ruta" data-r="${k}" aria-pressed="${S.ruta === k}">${p.nombre}<small>${p.bajada}</small></button>`).join('')}</div>
+      <div class="numrow"><div><div class="num">${total}</div><p class="et">páginas</p></div><div><div class="num">${horasN(total) < 1 ? Math.round(horasN(total) * 60) : Math.round(horasN(total))}</div><p class="et">${horasN(total) < 1 ? 'minutos' : 'horas'} de lectura atenta, aproximadas</p></div></div>
+      <p class="aviso">Calculado a <span class="stepper" style="vertical-align:middle"><button data-act="ritmo" data-d="-1" aria-label="Menos páginas por hora">−</button><b>${S.ritmo}</b><button data-act="ritmo" data-d="1" aria-label="Más páginas por hora">+</button></span> páginas por hora. Bourdieu es denso: para una primera lectura con notas, entre 10 y 20 páginas por hora es un ritmo razonable. Ajustalo al tuyo.</p>
+      ${filasPropio}
+    </div>
+    <div>
+      <h2>Tu plan</h2>
+      <p style="margin-top:14px" class="sans">Lo reparto en <span class="stepper"><button data-act="semanas" data-d="-1" aria-label="Una semana menos">−</button><b>${sem}</b><button data-act="semanas" data-d="1" aria-label="Una semana más">+</button></span> ${sem === 1 ? 'semana' : 'semanas'}${total ? ` · unas ${Math.ceil(total / sem)} páginas por semana` : ''}.</p>
+      ${total ? `<div style="border-top:1px solid var(--line);margin-top:10px">${pl.map((w, i) => `<div class="semana"><b>Semana ${i + 1}</b><ul>${w.items.map(it => `<li><a href="#${it.c.id}">${esc(it.c.numero)}</a> <span class="pg">${pp(it.r)}</span></li>`).join('')}</ul><span class="sub sans">${w.n} pp.</span></div>`).join('')}</div>` : '<p class="aviso">Marcá al menos un capítulo para armar el plan.</p>'}
+      ${sig ? `<div class="tarjeta" style="margin-top:22px"><p class="et">Seguí por acá</p><h3>${esc(sig.numero)} · ${esc(sig.titulo)}</h3><p class="pregunta" style="font-size:20px;margin:6px 0 14px">${esc(sig.pregunta_central)}</p><a class="btn pri" href="#${sig.id}">Abrir la guía</a></div>` : total ? '<div class="tarjeta" style="margin-top:22px"><h3>Terminaste el recorrido</h3><p>Repasá con las fichas de conceptos o mirá los debates sobre el libro.</p><a class="btn" href="#conceptos">Ir a las fichas</a></div>' : ''}
+    </div>
+  </div></section>`;
+}
+function captura(c) {
+  const t = tramos(c), n = t.reduce((a, r) => a + npags(r), 0);
+  return `<div><p class="et">${esc(c.parte)}</p><h3>${esc(c.numero)} · ${esc(c.titulo)}</h3>
+    <p class="sans sub" style="margin:0">${pp(c.paginas)} · ${npags(c.paginas)} páginas${n ? ` · en tu recorrido: ${n} páginas` : ' · fuera de tu recorrido'}</p></div>
+    <a class="btn" href="#${c.id}">Ver la guía</a>`;
+}
+
+/* ---------- Vista: lista de capítulos ---------- */
+function vCapitulos() {
+  let parte = '';
+  const filas = D.capitulos.map(c => {
+    const st = C(c.id), est = st.estado || '';
+    const hechas = Object.values(st.sec || {}).filter(Boolean).length;
+    const cab = c.parte !== parte ? `<p class="parte-t">${esc(c.parte)}</p>` : ''; parte = c.parte;
+    return `${cab}<a class="caprow" href="#${c.id}"><span class="cn">${esc(corto(c))}</span><div><h3>${esc(c.titulo)}</h3><p>${esc(c.numero)} · <span class="pg">${pp(c.paginas)}</span> · ${npags(c.paginas)} páginas · ${horas(npags(c.paginas))}</p><p style="margin-top:6px">${esc(c.pregunta_central)}</p>${hechas ? `<p class="progreso" style="margin-top:6px">${hechas} de ${c.secciones.length} secciones leídas</p>` : ''}</div>
+      <span class="estado ${est}">${est === 'leido' ? 'Leído' : est === 'leyendo' ? 'Leyendo' : 'Sin empezar'}</span></a>`;
+  }).join('');
+  return `<section class="band"><div class="wrap"><h1>Capítulos</h1><p class="lead" style="margin-top:12px;max-width:40em">Cada guía tiene tres momentos: antes de leer (la pregunta, la idea fuerza, los conceptos), mientras leés (sección por sección, con páginas) y después (preguntas, autoevaluación y tu propia explicación).</p>${filas}</div></section>`;
+}
+
+/* ---------- Vista: capítulo ---------- */
+const normal = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[«»"“”]/g, '').trim();
+const slug = s => normal(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+function chip(t) {
+  const g = GLOS[normal(t)];
+  return g ? `<a class="chip" href="#k-${g.slug}">${esc(t)}<span class="flecha" aria-hidden="true">→</span></a>` : `<span class="chip suelto">${esc(t)}</span>`;
+}
+function vCap(id) {
+  const c = POR_ID[id], st = C(id);
+  const tab = S.tabs[id] || 'antes';
+  const i = D.capitulos.indexOf(c), prev = D.capitulos[i - 1], next = D.capitulos[i + 1];
+  const n = npags(c.paginas);
+  const hechas = c.secciones.filter((s, k) => (st.sec || {})[k]).length;
+  const est = st.estado || '';
+  const cuerpo = tab === 'antes' ? tAntes(c) : tab === 'durante' ? tDurante(c, st) : tDespues(c, st);
+  return `<section class="cab-cap"><div class="wrap">
+    <p class="migas"><a href="#capitulos">Capítulos</a> · ${esc(c.parte)}</p>
+    <h1>${esc(c.numero)}<br>${esc(c.titulo)}</h1>
+    <p class="meta"><span class="pg">${pp(c.paginas)}</span><span>${n} páginas</span><span>${horas(n)}</span><span>${c.secciones.length} secciones</span></p>
+    <div class="seg" role="group" aria-label="Estado del capítulo" style="margin-top:16px">${[['', 'Sin empezar'], ['leyendo', 'Leyendo'], ['leido', 'Leído']].map(([k, t]) => `<button data-act="estado" data-cap="${id}" data-e="${k}" aria-pressed="${est === k}">${t}</button>`).join('')}</div>
+    <p class="pregunta">${esc(c.pregunta_central)}</p>
+    <div class="tabs" role="tablist">${[['antes', 'Antes de leer'], ['durante', 'Mientras leés'], ['despues', 'Después de leer']].map(([k, t]) => `<button role="tab" data-act="tab" data-cap="${id}" data-t="${k}" aria-selected="${tab === k}">${t}${k === 'durante' && hechas ? ` · ${hechas}/${c.secciones.length}` : ''}</button>`).join('')}</div>
+  </div></section>
+  <section style="padding-block:8px 10px"><div class="wrap" id="cuerpo-cap">${cuerpo}
+    <div class="cierre">${tab !== 'despues' ? `<button class="btn pri" data-act="tab" data-cap="${id}" data-t="${tab === 'antes' ? 'durante' : 'despues'}">Seguir: ${tab === 'antes' ? 'mientras leés' : 'después de leer'}</button>` : `<button class="btn pri" data-act="estado" data-cap="${id}" data-e="leido">${est === 'leido' ? '✓ Capítulo leído' : 'Marcar el capítulo como leído'}</button>`}
+      ${prev ? `<a class="btn" href="#${prev.id}">← ${esc(prev.numero)}</a>` : ''}${next ? `<a class="btn" href="#${next.id}">${esc(next.numero)} →</a>` : ''}</div>
+  </div></section>`;
+}
+function tAntes(c) {
+  const mins = minimos(c), nm = mins.reduce((a, r) => a + npags(r), 0);
+  return `<div class="grid2" style="margin-top:8px">
+    <div class="lectura"><h3>La idea fuerza</h3><p class="lead">${esc(c.idea_fuerza)}</p><h3>Dónde está en el libro</h3><p>${esc(c.lugar_en_el_libro)}</p></div>
+    <div class="lectura"><h3>Antes de abrir el libro</h3><ol class="consejos">${(c.antes_de_leer || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+  </div>
+  <h3>Conceptos que vas a encontrar</h3><div class="chips">${(c.conceptos || []).map(k => chip(k.termino)).join('')}</div>
+  <h3>Si tenés poco tiempo</h3><p class="sub sans" style="font-size:16px">${nm} de ${npags(c.paginas)} páginas. Leelas en este orden y después volvé al resto.</p>
+  <ul class="minima">${(c.lectura_minima || []).map(x => `<li><span class="pg">${esc(pgs(x.paginas))}</span><span>${esc(x.por_que)}</span></li>`).join('')}</ul>`;
+}
+function tDurante(c, st) {
+  const hechas = c.secciones.filter((s, k) => (st.sec || {})[k]).length;
+  return `<div class="acciones" style="justify-content:space-between;margin:14px 0 4px"><div class="progreso">${hechas} de ${c.secciones.length} secciones leídas<div class="barra"><i style="width:${hechas / c.secciones.length * 100}%"></i></div></div></div>
+  <div class="tutor solo-tutor"><h3>¿Te trabaste con un pasaje?</h3><p style="font-size:16px">Copiá el fragmento que no entendés (o contá qué te frena) y la página. El tutor te ayuda a desarmarlo: qué dice, cómo está armada la oración y qué buscar al releer. No reemplaza la lectura.</p>
+    <textarea id="trabe-txt" placeholder="Fragmento o duda, con la página. Por ejemplo: p. 104, no entiendo qué quiere decir con la clase construida"></textarea>
+    <div class="acciones"><button class="btn pri" data-act="trabe" data-cap="${c.id}">Ayudame con este pasaje</button></div><div id="trabe-out"></div></div>
+  <ol class="secs">${c.secciones.map((s, k) => sec(c, s, k, st)).join('')}</ol>`;
+}
+function sec(c, s, k, st) {
+  const r = Array.isArray(s.paginas) ? s.paginas : rango(s.paginas) || [0, 0];
+  const nota = ((st.notas || {})[k]) || '';
+  const abierta = nota || (OPEN[c.id + k]);
+  return `<li class="sec n${s.nivel || 1}" id="s${k}"><div class="pg">p. ${r[0]}</div><div class="cuerpo">
+    <h3>${esc(s.titulo)}</h3><p class="et">${pp(r)}</p>
+    <p>${esc(s.que_hace)}</p>
+    ${(s.pasos || []).length ? `<ol class="pasos">${s.pasos.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
+    ${(s.evidencia || []).map(e => `<div class="evid"><p class="et">${esc(cap1(e.tipo))} · <span class="pg">${esc(pgs(e.paginas))}</span></p><h4>${esc(e.nombre)}</h4><p>${esc(e.que_muestra)}</p>${e.como_leerlo ? `<details><summary>Cómo leerlo</summary><p>${esc(e.como_leerlo)}</p></details>` : ''}</div>`).join('')}
+    ${(s.trampas || []).map(t => `<div class="trampa"><p class="et">Acá se complica · <span class="pg">${esc(pgs(t.paginas))}</span></p><p>${esc(t.problema)}</p><p><b class="sans">Cómo encararlo.</b> ${esc(t.estrategia)}</p></div>`).join('')}
+    ${(s.contexto || []).length ? `<dl class="ctx">${s.contexto.map(x => `<dt>${esc(x.termino)}</dt><dd>${esc(x.explicacion)}</dd>`).join('')}</dl>` : ''}
+    ${(s.conceptos || []).length ? `<div class="chips">${s.conceptos.map(chip).join('')}</div>` : ''}
+    <div class="acciones"><label class="check"><input type="checkbox" data-campo="${c.id}|sec|${k}" ${(st.sec || {})[k] ? 'checked' : ''}> Ya lo leí</label>
+      ${abierta ? '' : `<button class="btn chico" data-act="anotar" data-cap="${c.id}" data-k="${k}">Anotar</button>`}</div>
+    ${abierta ? `<textarea class="nota" data-campo="${c.id}|notas|${k}" placeholder="Tu nota sobre esta sección: una idea, una duda, una página para volver">${esc(nota)}</textarea>` : ''}
+  </div></li>`;
+}
+const OPEN = {};
+const cap1 = s => { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
+function tDespues(c, st) {
+  const auto = st.auto || {};
+  const resp = Object.keys(auto).length, bien = Object.entries(auto).filter(([q, o]) => c.autoevaluacion[q] && c.autoevaluacion[q].correcta === o).length;
+  return `<h3>Para comprobar que entendiste</h3><p class="aviso">Escribí tu respuesta antes de abrir la esperada: recordar antes de mirar es lo que fija la lectura.</p>
+  ${(c.comprension || []).map((q, k) => `<div class="preg"><p class="q"><b class="sans">${k + 1}.</b> ${esc(q.pregunta)}</p><p class="busca">Buscá en: <span class="pg">${esc(q.busca_en)}</span></p>
+    <textarea data-campo="${c.id}|comp|${k}" placeholder="Tu respuesta">${esc((st.comp || {})[k] || '')}</textarea>
+    <details><summary>Ver la respuesta esperada</summary><div class="esperada"><p style="margin:0">${esc(q.respuesta)}</p></div></details></div>`).join('')}
+  <h3>Para pensar y discutir</h3>
+  ${(c.reflexion || []).map((q, k) => `<div class="preg"><p class="q"><b class="sans">${k + 1}.</b> ${esc(q.pregunta)}</p><textarea data-campo="${c.id}|refl|${k}" placeholder="Lo que pensás">${esc((st.refl || {})[k] || '')}</textarea></div>`).join('')}
+  <h3>Autoevaluación</h3><p class="aviso">${resp ? `Llevás ${bien} de ${resp} bien. ` : ''}Una sola opción es correcta. Si te equivocás, la explicación te dice dónde volver.</p>
+  ${(c.autoevaluacion || []).map((q, k) => {
+    const o = auto[k];
+    return `<div class="preg"><p class="q"><b class="sans">${k + 1}.</b> ${esc(q.pregunta)}</p><div class="ops">${q.opciones.map((op, j) => {
+      let cl = ''; if (o !== undefined) { if (j === q.correcta) cl = 'bien'; else if (j === o) cl = 'mal'; }
+      return `<button class="op ${cl}" data-act="op" data-cap="${c.id}" data-q="${k}" data-o="${j}" ${o !== undefined ? 'aria-disabled="true"' : ''}>${'ABCD'[j]}. ${esc(op)}</button>`;
+    }).join('')}</div>${o !== undefined ? `<div class="fb"><b class="sans">${o === q.correcta ? '✓ Correcto.' : '✗ No es esa.'}</b> ${esc(q.explicacion)} <span class="pg">${esc(q.paginas)}</span></div><button class="btn chico" data-act="op-reset" data-cap="${c.id}" data-q="${k}">Volver a intentar</button>` : ''}</div>`;
+  }).join('')}
+  <h3>Explicalo con tus palabras</h3>
+  <div class="preg" style="border:0;padding-top:0"><p class="q">${esc(c.explicalo?.consigna || '')}</p>
+    <textarea data-campo="${c.id}|expl|0" style="min-height:160px" placeholder="Tu explicación, como si se la contaras a alguien que no leyó el libro">${esc((st.expl || {})[0] || '')}</textarea>
+    <details><summary>Una buena explicación incluye…</summary><ul>${(c.explicalo?.criterios || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>
+    <div class="solo-tutor"><div class="acciones"><button class="btn pri" data-act="devol" data-cap="${c.id}">Pedir una devolución al tutor</button><span class="aviso">Te dice qué está bien, qué falta y qué releer. No te pone nota.</span></div></div>
+    <div id="devol-out">${st.devol ? `<div class="respuesta">${esc(st.devol)}</div>` : ''}</div>
+  </div>`;
+}
+
+/* ---------- Vista: conceptos ---------- */
+let GLOS = {};
+let filtro = '';
+function vConceptos(sel) {
+  const g = D.glosario;
+  const actual = g.find(x => x.slug === sel) || null;
+  if (S.fichasOn) return vFichas();
+  return `<section class="band"><div class="wrap">
+    <div class="acciones" style="justify-content:space-between;align-items:end"><div><h1>Conceptos</h1><p class="lead" style="margin-top:12px;max-width:38em">Los términos con los que trabaja el libro, explicados con palabras simples y con las páginas donde aparecen.</p></div>
+      <button class="btn pri" data-act="fichas">Repasar con fichas</button></div>
+    <div class="glos" style="margin-top:20px">
+      <div><label class="et" for="buscar">Buscar un concepto</label><input type="search" id="buscar" value="${esc(filtro)}" placeholder="habitus, capital, campo…" autocomplete="off">
+        <ul class="glos-lista" id="glos-lista">${listaGlos(sel)}</ul></div>
+      <div class="def" id="def">${actual ? defGlos(actual) : `<p class="et">Elegí un concepto de la lista</p><h2>${g.length} conceptos</h2><p class="lectura">Empezá por los que más se repiten: ${g.slice().sort((a, b) => (b.capitulos || []).length - (a.capitulos || []).length).slice(0, 6).map(x => `<a href="#k-${x.slug}">${esc(x.termino)}</a>`).join(', ')}.</p>`}</div>
+    </div></div></section>`;
+}
+function listaGlos(sel) {
+  const f = normal(filtro);
+  return D.glosario.filter(x => !f || normal(x.termino).includes(f) || normal(x.definicion).includes(f))
+    .map(x => `<li><a href="#k-${x.slug}" ${x.slug === sel ? 'aria-current="true"' : ''}>${esc(x.termino)}<small>${(x.capitulos || []).length} cap.</small></a></li>`).join('') || '<li class="aviso" style="padding:10px 0">Ningún concepto coincide.</li>';
+}
+function defGlos(x) {
+  const nivel = S.fichas[x.slug];
+  return `<p class="et">Concepto</p><h2>${esc(x.termino)}</h2>
+    <p class="lead lectura">${esc(x.definicion)}</p>
+    ${x.paginas_clave?.length ? `<p class="sans">Páginas clave: ${x.paginas_clave.map(p => `<span class="pg">${esc(p)}</span>`).join(' · ')}</p>` : ''}
+    ${x.confusion ? `<div class="trampa"><p class="et">Cuidado con</p><p>${esc(x.confusion)}</p></div>` : ''}
+    ${x.ejemplo ? `<div class="evid"><p class="et">Para pensarlo cerca</p><p style="margin:0">${esc(x.ejemplo)}</p></div>` : ''}
+    <h3>En cada capítulo</h3>${(x.capitulos || []).map(a => { const c = POR_ID[a.id]; return c ? `<div class="apar"><a class="sans" href="#${c.id}">${esc(c.numero)}</a><p>${esc(a.nota)} <span class="pg">${esc(a.paginas || '')}</span></p></div>` : ''; }).join('')}
+    ${x.relacionados?.length ? `<h3>Relacionados</h3><div class="chips">${x.relacionados.map(r => { const y = D.glosario.find(z => z.slug === r || normal(z.termino) === normal(r)); return y ? `<a class="chip" href="#k-${y.slug}">${esc(y.termino)}</a>` : ''; }).join('')}</div>` : ''}
+    ${nivel !== undefined ? `<p class="aviso" style="margin-top:18px">En las fichas lo marcaste como: ${['no lo sabía', 'más o menos', 'lo sabía'][nivel]}.</p>` : ''}`;
+}
+let fichaIdx = null, fichaVer = false;
+function ordenFichas() { return D.glosario.slice().sort((a, b) => (S.fichas[a.slug] ?? -1) - (S.fichas[b.slug] ?? -1)); }
+function vFichas() {
+  const o = ordenFichas();
+  if (fichaIdx === null || !o[fichaIdx]) fichaIdx = 0;
+  const x = o[fichaIdx];
+  const cuenta = [0, 1, 2].map(n => Object.values(S.fichas).filter(v => v === n).length);
+  return `<section class="band"><div class="wrap">
+    <div class="acciones" style="justify-content:space-between"><h1>Fichas</h1><button class="btn" data-act="fichas">Volver a la lista</button></div>
+    <p class="aviso" style="margin-top:10px">Primero aparecen los que todavía no repasaste o no sabías. Llevás ${cuenta[2]} sabidos, ${cuenta[1]} más o menos y ${cuenta[0]} por repasar, de ${o.length}.</p>
+    <div class="ficha"><p class="et">Concepto ${fichaIdx + 1} de ${o.length}</p><div class="term">${esc(x.termino)}</div>
+      ${fichaVer ? `<div class="resp"><p>${esc(x.definicion)}</p>${x.paginas_clave?.length ? `<p class="sans">Páginas clave: ${x.paginas_clave.map(p => `<span class="pg">${esc(p)}</span>`).join(' · ')}</p>` : ''}</div>
+        <p class="sans" style="margin-top:14px">¿Cómo te fue?</p><div class="seg" style="justify-content:center">${['No lo sabía', 'Más o menos', 'Lo sabía'].map((t, n) => `<button data-act="ficha-nivel" data-slug="${x.slug}" data-n="${n}">${t}</button>`).join('')}</div>`
+      : `<p>Explicalo en voz alta o por escrito, con un ejemplo del libro. Después mirá la definición.</p><button class="btn pri" data-act="ficha-ver">Mostrar la definición</button>`}
+    </div></div></section>`;
+}
+
+/* ---------- Vista: esquemas ---------- */
+const RUBROS = ['deporte', 'música', 'arte', 'lectura', 'comida y bebida', 'vivienda y objetos', 'vacaciones y viajes', 'otros'];
+let selItem = null, verCapa = 'ambos', verRubro = '', pasoLee = -1;
+function vEsquemas() {
+  const G = D.graficos || {};
+  const tabs = [['espacio', 'El espacio social'], ['habitus', 'El habitus'], ['corresp', 'Leer un análisis de correspondencias']];
+  if (G.alimentos?.puntos?.length) tabs.splice(2, 0, ['alimentos', 'El espacio de los alimentos']);
+  const t = S.esquema || 'espacio';
+  let cuerpo = '';
+  if (t === 'espacio') cuerpo = eEspacio(G.espacio_social);
+  else if (t === 'habitus') cuerpo = eHabitus(G.habitus);
+  else if (t === 'alimentos') cuerpo = eAlimentos(G.alimentos);
+  else cuerpo = eCorresp(G.correspondencias);
+  return `<section class="band" style="padding-bottom:10px"><div class="wrap"><h1>Esquemas</h1><p class="lead" style="margin-top:12px;max-width:40em">Los gráficos del libro condensan el argumento. Acá están redibujados de forma simplificada para que puedas recorrerlos; comparalos siempre con el original.</p>
+    <div class="tabs" role="tablist">${tabs.map(([k, n]) => `<button role="tab" data-act="esquema" data-t="${k}" aria-selected="${t === k}">${n}</button>`).join('')}</div></div></section>
+    <section style="padding-bottom:20px"><div class="wrap">${cuerpo}</div></section>`;
+}
+function eEspacio(E) {
+  if (!E) return '<p>Sin datos.</p>';
+  return `<div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:20px">
+    <div style="grid-column:1/-1">
+      <div class="acciones" style="margin-bottom:10px"><div class="seg" role="group" aria-label="Qué mostrar">${[['ambos', 'Todo'], ['pos', 'Posiciones sociales'], ['pra', 'Estilos de vida'], ...(E.datos?.length ? [['dat', 'Datos']] : [])].map(([k, n]) => `<button data-act="capa" data-c="${k}" aria-pressed="${verCapa === k}">${n}</button>`).join('')}</div>
+        <label class="sans" style="display:flex;gap:8px;align-items:center">Rubro <select id="rubro" style="min-height:44px;font:16px var(--sans);padding:6px 10px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg)"><option value="">Todos</option>${RUBROS.filter(r => E.practicas.some(p => p.rubro === r)).map(r => `<option ${verRubro === r ? 'selected' : ''}>${r}</option>`).join('')}</select></label></div>
+      <div class="plano-caja"><svg class="plano" id="plano" role="img" aria-label="Esquema simplificado del espacio social y de los estilos de vida"></svg></div>
+      <p class="aviso" id="ocultas" style="margin-top:6px"></p>
+      <div class="info" id="info">${infoItem()}</div>
+    </div>
+    <div><h3>Cómo leerlo</h3><ol class="pasoslee">${(E.como_leer || []).map(x => `<li><span>${esc(x)}</span></li>`).join('')}</ol></div>
+    <div><h3>Los ejes</h3><p><b class="sans">Vertical.</b> ${esc(E.ejes?.vertical)}</p><p><b class="sans">Horizontal.</b> ${esc(E.ejes?.horizontal)}</p><p><b class="sans">La tercera dimensión.</b> ${esc(E.ejes?.tercera_dimension)}</p>
+      <h3>Lo que el esquema no dice</h3><ul>${(E.advertencias || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <p class="sans">Original: <span class="pg">${esc(E.fuente)}</span>. <a href="#c2">Ir a la guía del capítulo 2</a>.</p></div>
+  </div>`;
+}
+function infoItem() {
+  if (!selItem) return '<p class="et">Tocá una posición o una práctica</p><p class="sub" style="margin:0">Arriba, más capital en total; a la izquierda, más capital cultural que económico; a la derecha, al revés.</p>';
+  const x = selItem;
+  const zona = `${x.y > 0.33 ? 'arriba' : x.y < -0.33 ? 'abajo' : 'en el medio'}${x.x < -0.33 ? ', a la izquierda' : x.x > 0.33 ? ', a la derecha' : ''}`;
+  return `<p class="et">${x.tipo === 'pos' ? 'Posición social' : x.tipo === 'dat' ? 'Dato' : 'Práctica · ' + esc(x.rubro || '')} · ${zona}</p><h3 style="margin:0 0 6px">${esc(x.nombre)}${x.valor ? ': ' + esc(x.valor) : ''}</h3>${x.nota ? `<p style="margin:0" class="lectura">${esc(x.nota)}</p>` : ''}${FLECHAS[x.flecha] ? `<p class="sans sub" style="margin:8px 0 0">${FLECHAS[x.flecha][0]} Entre 1962 y 1968 la categoría ${FLECHAS[x.flecha][1]}. Es la flecha que acompaña al rótulo en el gráfico.</p>` : ''}`;
+}
+let PLANO_ITEMS = [];
+const FLECHAS = { sube: ['↗', 'creció más del 25 %'], estable: ['→', 'creció menos del 25 % (el texto la trata como estable)'], baja: ['↘', 'se achicó'] };
+function dibujarPlano(svg, items, rot) {
+  const W = svg.clientWidth || 700;
+  const H = Math.round(Math.max(520, Math.min(W * (W < 660 ? 1.35 : 0.95), 860)));
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.style.height = H + 'px';
+  const px = 16, py = 30;
+  const X = x => px + (x + 1) / 2 * (W - 2 * px), Y = y => py + (1 - (y + 1) / 2) * (H - 2 * py);
+  const ns = 'http://www.w3.org/2000/svg';
+  svg.innerHTML = `<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+    <g style="color:var(--ink)"><line class="eje" x1="${X(0)}" y1="${Y(1)}" x2="${X(0)}" y2="${Y(-1)}" marker-start="url(#fl)" marker-end="url(#fl)"/><line class="eje" x1="${X(-1)}" y1="${Y(0)}" x2="${X(1)}" y2="${Y(0)}" marker-start="url(#fl)" marker-end="url(#fl)"/></g>
+    <text class="ejet" x="${X(0) + 8}" y="${py - 12}">${esc(rot.arriba)}</text><text class="ejet" x="${X(0) + 8}" y="${H - 8}">${esc(rot.abajo)}</text>
+    <text class="ejet" x="${px}" y="${Y(0) - 10}">${esc(rot.izq)}</text><text class="ejet" x="${W - px}" y="${Y(0) - 10}" text-anchor="end">${esc(rot.der)}</text>`;
+  const puestos = [];
+  const choca = b => puestos.some(o => b.x < o.x + o.w + 2 && b.x + b.w + 2 > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+  svg.querySelectorAll('text.ejet').forEach(t => { const b = t.getBBox(); puestos.push({ x: b.x, y: b.y, w: b.width, h: b.height }); });
+  let ocultas = 0;
+  svg.classList.toggle('chico', W < 660);
+  const orden = items.slice().sort((a, b) => (a.tipo === 'pos' ? 0 : a.tipo === 'dat' ? 2 : 1) - (b.tipo === 'pos' ? 0 : b.tipo === 'dat' ? 2 : 1));
+  orden.forEach(it => {
+    const g = document.createElementNS(ns, 'g');
+    g.setAttribute('class', `it ${it.tipo}${selItem === it ? ' sel' : ''}`);
+    g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', it.nombre);
+    const t = document.createElementNS(ns, 'text');
+    t.textContent = it.tipo === 'pos' ? it.nombre.toUpperCase() + (FLECHAS[it.flecha] ? ' ' + FLECHAS[it.flecha][0] : '') : it.tipo === 'dat' ? `${it.nombre}: ${it.valor}` : it.nombre;
+    g.appendChild(t); svg.appendChild(g);
+    const x = X(it.x), y = Y(it.y);
+    t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'middle');
+    const pad = it.tipo === 'pos' ? 5 : 1;
+    const b0 = t.getBBox();
+    const base = { x: b0.x - pad, y: b0.y - pad, w: b0.width + 2 * pad, h: b0.height + 2 * pad };
+    const dentro = c => { const dx = Math.max(0, 4 - c.x) - Math.max(0, c.x + c.w - (W - 4)); return { ...c, x: c.x + dx }; };
+    let visible = true;
+    if (it.tipo === 'pos' && verCapa === 'pra') g.classList.add('tenue');
+    if (it.tipo === 'pra' && (verCapa === 'pos' || verCapa === 'dat' || (verRubro && it.rubro !== verRubro))) visible = false;
+    if (it.tipo === 'dat' && verCapa !== 'dat') visible = false;
+    if (!visible) { g.classList.add('oculto'); return; }
+    // Busca un lugar libre cerca del punto; las posiciones se corren más lejos que las prácticas
+    const pasos = it.tipo === 'pos' ? [[0, 0], [0, -1], [0, 1], [-.5, 0], [.5, 0], [0, -2], [0, 2], [-.5, -1], [.5, -1], [-.5, 1], [.5, 1], [0, -3], [0, 3], [-1, 0], [1, 0], [-.5, -2], [.5, -2], [-.5, 2], [.5, 2], [-1, -1], [1, -1], [-1, 1], [1, 1], [0, -4], [0, 4]]
+      : [[0, 0], [0, -1], [0, 1], [0, -2], [0, 2], [0, -3], [0, 3]];
+    let caja = null, menos = null, area = Infinity;
+    const pisa = c => puestos.reduce((s, o) => s + Math.max(0, Math.min(c.x + c.w, o.x + o.w) - Math.max(c.x, o.x)) * Math.max(0, Math.min(c.y + c.h, o.y + o.h) - Math.max(c.y, o.y)), 0);
+    for (const [fx, fy] of pasos) {
+      const c = dentro({ ...base, x: base.x + fx * base.w * 0.6, y: base.y + fy * (base.h * 0.55 + 2) });
+      if (!choca(c)) { caja = c; break; }
+      const a = pisa(c); if (a < area) { area = a; menos = c; }
+    }
+    if (!caja) {
+      if (it.tipo !== 'pos' && selItem !== it) { g.classList.add('oculto'); ocultas++; return; }
+      caja = menos || dentro(base);
+    }
+    t.setAttribute('x', caja.x + caja.w / 2); t.setAttribute('y', caja.y + caja.h / 2);
+    puestos.push(caja);
+    if (it.tipo === 'pos') {
+      const r = document.createElementNS(ns, 'rect'); r.setAttribute('x', caja.x); r.setAttribute('y', caja.y); r.setAttribute('width', caja.w); r.setAttribute('height', caja.h); r.setAttribute('rx', 2); g.insertBefore(r, t);
+      const cx = caja.x + caja.w / 2, cy = caja.y + caja.h / 2;
+      if (Math.abs(cx - x) > caja.w / 2 || Math.abs(cy - y) > caja.h / 2) {
+        // Corrida de su lugar: punto en el lugar exacto y una línea fina hasta la caja
+        const ex = Math.max(caja.x, Math.min(x, caja.x + caja.w)), ey = Math.max(caja.y, Math.min(y, caja.y + caja.h));
+        const l = document.createElementNS(ns, 'line'); l.setAttribute('class', 'guia'); l.setAttribute('x1', x); l.setAttribute('y1', y); l.setAttribute('x2', ex); l.setAttribute('y2', ey);
+        const p = document.createElementNS(ns, 'circle'); p.setAttribute('cx', x); p.setAttribute('cy', y); p.setAttribute('r', 3);
+        g.insertBefore(l, r); g.insertBefore(p, r);
+      }
+    }
+    g.addEventListener('click', () => elegir(it));
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); elegir(it); } });
+  });
+  return ocultas;
+}
+function elegir(it) { selItem = it; dibujarTodo(); const i = $('#info'); if (i) i.innerHTML = infoItem(); }
+function dibujarTodo() {
+  const svg = $('#plano'); if (!svg) return;
+  const t = S.esquema;
+  if (t === 'espacio') {
+    const E = D.graficos.espacio_social;
+    if (!PLANO_ITEMS.length) PLANO_ITEMS = [...E.posiciones.map(p => ({ ...p, tipo: 'pos' })), ...E.practicas.map(p => ({ ...p, tipo: 'pra' })), ...(E.datos || []).map(p => ({ ...p, tipo: 'dat' }))];
+    const n = dibujarPlano(svg, PLANO_ITEMS, { arriba: 'Volumen de capital +', abajo: 'Volumen de capital −', izq: 'Capital cultural + · económico −', der: 'Capital económico + · cultural −' });
+    const o = $('#ocultas'); if (o) o.textContent = n ? `${n} rótulos no entran a este ancho sin pisarse: elegí un rubro para verlos.` : '';
+  } else if (t === 'alimentos') {
+    const A = D.graficos.alimentos;
+    const its = A.puntos.map(p => ({ ...p, tipo: p.tipo === 'posición' ? 'pos' : 'pra', rubro: 'comida y bebida' }));
+    const n = dibujarPlano(svg, its, A.rotulos || { arriba: '', abajo: '', izq: '', der: '' });
+    const o = $('#ocultas'); if (o) o.textContent = n ? `${n} rótulos no entran a este ancho.` : '';
+  }
+}
+function eAlimentos(A) {
+  return `<div style="margin-top:20px"><p class="lectura">${esc(A.ejes)}</p><div class="plano-caja"><svg class="plano" id="plano" role="img" aria-label="Esquema simplificado del espacio de los consumos alimenticios"></svg></div><p class="aviso" id="ocultas"></p><div class="info" id="info">${infoItem()}</div><p class="lectura">${esc(A.lectura)}</p><p class="sans">Original: <span class="pg">${esc(A.fuente)}</span></p></div>`;
+}
+let cajaSel = null;
+function eHabitus(H) {
+  if (!H) return '<p>Sin datos.</p>';
+  const caja = id => H.cajas.find(c => c.id === id);
+  const b = (id, extra = '') => { const c = caja(id); return c ? `<button class="caja ${extra}" data-act="caja" data-id="${id}" aria-pressed="${cajaSel === id}">${esc(c.rotulo)}</button>` : ''; };
+  const ids = H.cajas.map(c => c.id);
+  const cols = H.columnas || [[ids[0]], [ids[1]], ids.slice(2, 4), [ids[4]], [ids[5]]];
+  const sel = cajaSel && caja(cajaSel);
+  return `<div style="margin-top:20px"><p class="lectura">${esc(H.lectura)}</p>
+    <div class="hab">${cols.map(col => `<div class="col">${col.map(id => b(id, /prac/.test(id) ? 'circ' : '')).join('')}</div>`).join('')}</div>
+    <div class="hab dos" aria-hidden="true">${cols.map(col => `<div class="col">${col.map(id => { const c = caja(id); return c ? `<div class="caja ${/prac/.test(id) ? 'circ' : ''}" style="cursor:default">${esc(c.rotulo.replace(/\s*1$/, ''))} 2</div>` : ''; }).join('')}</div>`).join('')}</div>
+    <p class="aviso">La segunda fila, más clara, es otra condición de existencia: el mismo mecanismo produce otro estilo de vida. Las diferencias entre filas son las que el gusto percibe y clasifica.</p>
+    <div class="info">${sel ? `<p class="et">Tocaste</p><h3 style="margin:0 0 6px">${esc(sel.rotulo)}</h3><p class="lectura">${esc(sel.explicacion)}</p>${sel.ejemplo ? `<div class="evid"><p class="et">Un ejemplo cercano</p><p style="margin:0">${esc(sel.ejemplo)}</p></div>` : ''}` : '<p class="et">Tocá una caja para ver qué es</p>'}</div>
+    <div class="acciones"><button class="btn" data-act="caja-paso" data-d="-1">← Anterior</button><button class="btn pri" data-act="caja-paso" data-d="1">Recorrer el esquema →</button></div>
+    <p class="sans" style="margin-top:14px">Original: <span class="pg">${esc(H.fuente)}</span>. <a href="#c3">Ir a la guía del capítulo 3</a>.</p></div>`;
+}
+function eCorresp(K) {
+  if (!K) return '<p>Sin datos.</p>';
+  return `<div class="grid2" style="margin-top:20px"><div class="lectura"><h3>Qué es</h3><p>${esc(K.que_es)}</p><p class="sans">En el libro: <span class="pg">${esc(K.paginas)}</span></p></div>
+    <div><h3>Cómo leer un plano factorial</h3><ol class="pasoslee">${(K.como_leer || []).map(x => `<li><span>${esc(x)}</span></li>`).join('')}</ol></div></div>`;
+}
+
+/* ---------- Vista: contexto ---------- */
+let filtroCtx = '';
+function vContexto() {
+  const L = D.lectura || [];
+  return `<section class="band"><div class="wrap"><h1>Contexto</h1><p class="lead" style="margin-top:12px;max-width:40em">Dos cosas que traban la lectura: el estilo de Bourdieu y la Francia de los años sesenta y setenta, donde se hizo la encuesta.</p>
+    <h2 style="margin-top:34px">Cómo leer a Bourdieu</h2>
+    <div class="cards" style="margin-top:16px">${L.map(x => `<div class="card"><h3 style="margin-top:0">${esc(x.titulo)}</h3><p>${esc(x.texto)}</p></div>`).join('')}</div>
+    <h2 style="margin-top:44px">La Francia de la encuesta</h2>
+    <p class="lectura" style="margin-top:12px">Instituciones, títulos, diarios, artistas y otras referencias que el libro da por sabidas. Las equivalencias argentinas son aproximadas.</p>
+    <div style="max-width:520px;margin:12px 0"><label class="et" for="buscar-ctx">Buscar</label><input type="search" id="buscar-ctx" value="${esc(filtroCtx)}" placeholder="BEPC, Le Figaro, grandes écoles…" autocomplete="off"></div>
+    ${gruposCtx().length > 1 ? `<div class="chips" role="group" aria-label="Filtrar por tema" style="margin:4px 0 18px">${['', ...gruposCtx()].map(g => `<button class="chip" data-act="grupo-ctx" data-g="${esc(g)}" aria-pressed="${grupoCtx === g}">${g ? esc(g[0].toUpperCase() + g.slice(1)) : 'Todo'}</button>`).join('')}</div>` : ''}
+    <div id="ctx-lista">${listaCtx()}</div></div></section>`;
+}
+const GRUPOS_CTX = ['escuela y títulos', 'trabajo y categorías', 'prensa, radio y tele', 'música', 'artes y espectáculos', 'literatura y pensamiento', 'consumo y vida cotidiana', 'política e instituciones', 'otros'];
+let grupoCtx = '';
+function gruposCtx() { const hay = new Set((D.contexto || []).map(x => x.grupo).filter(Boolean)); return [...GRUPOS_CTX.filter(g => hay.has(g)), ...[...hay].filter(g => !GRUPOS_CTX.includes(g))]; }
+function listaCtx() {
+  const f = normal(filtroCtx);
+  const l = (D.contexto || []).filter(x => (!f || normal(x.termino + ' ' + x.explicacion).includes(f)) && (!grupoCtx || x.grupo === grupoCtx));
+  const fila = x => `<div class="linea" style="grid-template-columns:minmax(8em,14em) minmax(0,1fr)"><b class="sans">${esc(x.termino)}</b><p>${esc(x.explicacion)} ${(x.apariciones || []).map(a => { const c = POR_ID[a.id]; return c ? `<a class="sans sub" href="#${c.id}">${esc(c.numero)}</a>${a.paginas ? ` <span class="pg">${esc(a.paginas)}</span>` : ''}` : ''; }).join(' · ')}</p></div>`;
+  if (!l.length) return '<p class="aviso">Nada coincide.</p>';
+  if (f || grupoCtx || gruposCtx().length < 2) return l.map(fila).join('');
+  return gruposCtx().map(g => { const e = l.filter(x => x.grupo === g); return e.length ? `<h3 class="grupo-ctx">${esc(g[0].toUpperCase() + g.slice(1))}</h3>${e.map(fila).join('')}` : ''; }).join('') + l.filter(x => !x.grupo).map(fila).join('');
+}
+
+/* ---------- Vista: debates ---------- */
+function fuentes(f) { return (f || []).filter(u => /^https:\/\//.test(u)).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https:\/\/(www\.)?/, '').slice(0, 60))}</a>`).join('<br>'); }
+function vDebates() {
+  const B = D.debates;
+  if (!B) return '<section class="band"><div class="wrap"><h1>Debates</h1><p>Sin datos.</p></div></section>';
+  return `<section class="band"><div class="wrap"><h1>El libro y sus debates</h1>
+    <div class="grid2" style="margin-top:24px"><div class="lectura"><h2>Pierre Bourdieu</h2><p style="margin-top:12px">${esc(B.autor?.vida)}</p></div>
+    <div class="lectura"><h2><i>La distinción</i></h2><p style="margin-top:12px">${esc(B.la_obra?.publicacion)}</p><p>${esc(B.la_obra?.encuesta)}</p><p>${esc(B.la_obra?.recepcion)}</p><p class="card fuentes" style="border:0;padding:0">${fuentes(B.la_obra?.fuentes)}</p></div></div>
+    <h3>Obras para ubicarlo</h3><div style="border-top:1px solid var(--line)">${(B.autor?.obras || []).slice().sort((a, b) => a.anio - b.anio).map(o => `<div class="linea"><b class="an">${esc(o.anio)}</b><p><b class="sans">${esc(o.titulo)}</b>${o.original ? ` <span class="sub">(${esc(o.original)})</span>` : ''}. ${esc(o.nota)}</p></div>`).join('')}</div>
+  </div></section>
+  <section class="band zona"><div class="wrap"><h2>Críticas y continuaciones</h2><p class="lectura" style="margin-top:12px">El libro se volvió un clásico también por las discusiones que abrió. Leelas después de haber leído al menos el capítulo 1 y la conclusión.</p>
+    <div class="cards" style="margin-top:18px">${(B.debates || []).map(d => `<div class="card"><p class="et">${esc(d.anio)} · ${esc(d.edicion_castellano)}</p><h3 style="margin-top:0">${esc(d.quien)}</h3><p><i>${esc(d.obra)}</i></p><p>${esc(d.que_discute)}</p><p><b class="sans">Para vos.</b> ${esc(d.pregunta_para_vos)}</p><p class="fuentes">${fuentes(d.fuentes)}</p></div>`).join('')}</div></div></section>
+  <section class="band"><div class="wrap"><h2>Desde América Latina</h2>
+    <div class="cards" style="margin-top:18px">${(B.america_latina || []).map(d => `<div class="card"><p class="et">${esc(d.anio)} · ${esc(d.edicion)}</p><h3 style="margin-top:0">${esc(d.quien)}</h3><p><i>${esc(d.obra)}</i></p><p>${esc(d.aporte)}</p><p class="fuentes">${fuentes(d.fuentes)}</p></div>`).join('')}</div>
+    <h2 style="margin-top:44px">Para seguir</h2>
+    <div class="cards" style="margin-top:18px">${(B.para_seguir || []).map(d => `<div class="card"><p class="et">${esc(d.edicion)}</p><h3 style="margin-top:0">${esc(d.autor)}</h3><p><i>${esc(d.titulo)}</i> (${esc(d.anio)})</p><p>${esc(d.por_que)}</p><p class="fuentes">${fuentes(d.fuentes)}</p></div>`).join('')}</div></div></section>`;
+}
+
+/* ---------- Vista: mis notas ---------- */
+let DESCARGA = null;
+function textoNotas() {
+  const L = ['# Mis notas · La distinción (Pierre Bourdieu)', '', 'Páginas de la edición de Taurus, Madrid, 1998.', ''];
+  D.capitulos.forEach(c => {
+    const st = S.caps[c.id]; if (!st) return;
+    const b = [];
+    Object.entries(st.notas || {}).forEach(([k, v]) => { if (v.trim()) b.push(`- ${c.secciones[k]?.titulo || 'Sección'} (${pp(Array.isArray(c.secciones[k]?.paginas) ? c.secciones[k].paginas : [0, 0])}): ${v.trim()}`); });
+    const comp = Object.entries(st.comp || {}).filter(([, v]) => v.trim()).map(([k, v]) => `${+k + 1}. ${c.comprension[k]?.pregunta}\n   Mi respuesta: ${v.trim()}`);
+    const refl = Object.entries(st.refl || {}).filter(([, v]) => v.trim()).map(([k, v]) => `${+k + 1}. ${c.reflexion[k]?.pregunta}\n   ${v.trim()}`);
+    const ex = (st.expl || {})[0]?.trim();
+    if (!b.length && !comp.length && !refl.length && !ex && !st.estado) return;
+    L.push(`## ${c.numero} · ${c.titulo} (${pp(c.paginas)})`, `Estado: ${st.estado === 'leido' ? 'leído' : st.estado === 'leyendo' ? 'leyendo' : 'sin empezar'}`, '');
+    if (b.length) L.push('### Notas por sección', ...b, '');
+    if (comp.length) L.push('### Comprensión', ...comp, '');
+    if (refl.length) L.push('### Para pensar', ...refl, '');
+    if (ex) L.push('### Mi explicación', ex, '');
+    if (st.devol) L.push('### Devolución del tutor', st.devol, '');
+  });
+  return L.join('\n');
+}
+function vNotas() {
+  const t = textoNotas();
+  const vacio = t.split('\n').length <= 4;
+  return `<section class="band"><div class="wrap"><h1>Mis notas</h1>
+    <p class="lead" style="margin-top:12px;max-width:40em">Todo lo que escribiste en la guía, junto y en orden, listo para copiar a tu carpeta o a un documento.</p>
+    <div class="acciones" style="margin:16px 0"><button class="btn pri" data-act="copiar" ${vacio ? 'disabled' : ''}>Copiar todo</button>${DESCARGA ? `<button class="btn" data-act="descargar" ${vacio ? 'disabled' : ''}>Descargar (.md)</button>` : ''}<span class="aviso" id="copiado" aria-live="polite"></span></div>
+    ${vacio ? '<p class="aviso">Todavía no escribiste nada. Las notas, respuestas y explicaciones de cada capítulo van a aparecer acá.</p>' : `<pre style="white-space:pre-wrap;font:16px/1.55 var(--serif);background:var(--zone);padding:18px;border-radius:4px;max-width:52em">${esc(t)}</pre>`}
+    <h2 style="margin-top:40px">Dónde se guarda</h2>
+    <p class="lectura" style="margin-top:12px">Se guarda solo en este navegador y en este dispositivo: no lo ve nadie más. Si borrás los datos del navegador o cambiás de computadora, se pierde. Para llevarlo a otro lado, copiá la copia de seguridad y pegala en el otro navegador.</p>
+    <div class="acciones"><button class="btn" data-act="backup">Copiar copia de seguridad</button><button class="btn" data-act="restaurar-abrir">Restaurar una copia</button><button class="btn" data-act="borrar">${borrarPend ? '¿Seguro? Tocá de nuevo para borrar todo' : 'Borrar todo'}</button></div>
+    <div id="restaurar"></div></div></section>`;
+}
+let borrarPend = false;
+
+/* ---------- Enrutador ---------- */
+const VISTAS = { inicio: vInicio, capitulos: vCapitulos, conceptos: () => vConceptos(null), esquemas: vEsquemas, contexto: vContexto, debates: vDebates, notas: vNotas };
+let rutaActual = '';
+function render(mantener) {
+  const h = (location.hash.slice(1) || 'inicio');
+  let html, nav = h;
+  if (VISTAS[h]) html = VISTAS[h]();
+  else if (POR_ID[h]) { html = vCap(h); nav = 'capitulos'; if (S.ultimo !== h) { S.ultimo = h; guardar(); } }
+  else if (h.startsWith('k-')) { html = vConceptos(h.slice(2)); nav = 'conceptos'; }
+  else { html = vInicio(); nav = 'inicio'; }
+  const y = scrollY;
+  app.innerHTML = html;
+  document.querySelectorAll('nav.secciones a').forEach(a => { if (a.getAttribute('href') === '#' + nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  if (mantener) scrollTo(0, y); else if (rutaActual !== h) scrollTo(0, 0);
+  rutaActual = h;
+  estrechos();
+  if ($('#plano')) requestAnimationFrame(dibujarTodo);
+  if (h.startsWith('k-') && innerWidth < 760) $('#def')?.scrollIntoView({ block: 'start' });
+}
+addEventListener('hashchange', () => render(false));
+function estrechos() { document.querySelectorAll('.blq').forEach(b => b.classList.toggle('estrecho', b.offsetWidth < 96)); }
+let anchoPrev = 0;
+const ro = new ResizeObserver(() => { const w = app.clientWidth; if (w !== anchoPrev) { anchoPrev = w; estrechos(); if ($('#plano')) dibujarTodo(); } });
+ro.observe(app);
+
+/* ---------- Acciones ---------- */
+const ACT = {
+  ruta: t => { S.ruta = t.dataset.r; if (S.ruta === 'propio' && !Object.keys(S.propio).length) S.propio = { ...PRESETS.central.caps }; guardar(); render(true); },
+  propio: t => { S.propio[t.dataset.cap] = t.dataset.m; guardar(); render(true); },
+  ritmo: t => { S.ritmo = Math.min(40, Math.max(5, (+S.ritmo || 15) + +t.dataset.d)); guardar(); render(true); },
+  semanas: t => { S.semanas = Math.min(20, Math.max(1, (+S.semanas || 6) + +t.dataset.d)); guardar(); render(true); },
+  estado: t => { C(t.dataset.cap).estado = t.dataset.e; guardar(); render(true); },
+  tab: t => { S.tabs[t.dataset.cap] = t.dataset.t; guardar(); render(true); const tb = $('.tabs'); if (tb && tb.getBoundingClientRect().top < 0) tb.scrollIntoView({ block: 'start' }); },
+  anotar: t => { OPEN[t.dataset.cap + t.dataset.k] = true; render(true); $(`[data-campo="${t.dataset.cap}|notas|${t.dataset.k}"]`)?.focus(); },
+  op: t => { const st = C(t.dataset.cap); const a = obj(st, 'auto'); if (a[t.dataset.q] !== undefined) return; a[t.dataset.q] = +t.dataset.o; guardar(); render(true); },
+  'op-reset': t => { delete obj(C(t.dataset.cap), 'auto')[t.dataset.q]; guardar(); render(true); },
+  fichas: () => { S.fichasOn = !S.fichasOn; fichaIdx = 0; fichaVer = false; render(false); },
+  'ficha-ver': () => { fichaVer = true; render(true); },
+  'ficha-nivel': t => { S.fichas[t.dataset.slug] = +t.dataset.n; guardar(); fichaVer = false; const o = ordenFichas(); const i = o.findIndex(x => x.slug === t.dataset.slug); fichaIdx = o.length ? (i + 1) % o.length : 0; render(true); },
+  esquema: t => { S.esquema = t.dataset.t; selItem = null; cajaSel = null; PLANO_ITEMS = []; guardar(); render(true); },
+  capa: t => { verCapa = t.dataset.c; render(true); },
+  'grupo-ctx': t => { grupoCtx = t.dataset.g; render(true); },
+  caja: t => { cajaSel = t.dataset.id; render(true); },
+  'caja-paso': t => { const H = D.graficos.habitus; const ids = H.cajas.map(c => c.id); let i = ids.indexOf(cajaSel); i = i < 0 ? 0 : Math.min(ids.length - 1, Math.max(0, i + +t.dataset.d)); cajaSel = ids[i]; render(true); },
+  copiar: async () => { try { await navigator.clipboard.writeText(textoNotas()); $('#copiado').textContent = 'Copiado. Pegalo donde quieras.'; } catch (e) { $('#copiado').textContent = 'No pude copiar: seleccioná el texto de abajo y copialo a mano.'; } },
+  descargar: async () => { try { await DESCARGA.save({ filename: 'mis-notas-la-distincion.md', data: textoNotas() }); $('#copiado').textContent = 'Listo.'; } catch (e) { $('#copiado').textContent = 'La descarga no se pudo hacer: usá «Copiar todo».'; } },
+  backup: async () => { try { await navigator.clipboard.writeText(JSON.stringify({ guia: 'leer-distincion', v: 1, S })); $('#copiado').textContent = 'Copia de seguridad copiada. Guardala en un archivo de texto.'; } catch (e) { $('#copiado').textContent = 'No pude copiar.'; } },
+  'restaurar-abrir': () => { $('#restaurar').innerHTML = `<div class="tutor"><label class="et" for="rest-txt">Pegá la copia de seguridad</label><textarea id="rest-txt"></textarea><div class="acciones"><button class="btn pri" data-act="restaurar">Restaurar</button><span class="aviso" id="rest-msg"></span></div></div>`; },
+  restaurar: () => { try { const o = JSON.parse($('#rest-txt').value); if (o.guia !== 'leer-distincion' || !o.S) throw 0; S = Object.assign(S, o.S); guardar(); render(true); $('#copiado').textContent = 'Restaurado.'; } catch (e) { $('#rest-msg').textContent = 'Eso no parece una copia de esta guía.'; } },
+  borrar: () => { if (!borrarPend) { borrarPend = true; render(true); setTimeout(() => { if (borrarPend) { borrarPend = false; if (rutaActual === 'notas') render(true); } }, 5000); return; } borrarPend = false; S.caps = {}; S.fichas = {}; guardar(); render(true); },
+  trabe: t => tutorTrabe(t.dataset.cap),
+  devol: t => tutorDevol(t.dataset.cap),
+};
+app.addEventListener('click', e => { const t = e.target.closest('[data-act]'); if (t && ACT[t.dataset.act]) { e.preventDefault(); ACT[t.dataset.act](t, e); } });
+app.addEventListener('mouseover', e => { const b = e.target.closest('.blq'); if (b) { $('#capt').innerHTML = captura(POR_ID[b.dataset.cap]); } });
+app.addEventListener('focusin', e => { const b = e.target.closest('.blq'); if (b) { $('#capt').innerHTML = captura(POR_ID[b.dataset.cap]); } });
+app.addEventListener('input', e => {
+  const t = e.target;
+  if (t.id === 'buscar') { filtro = t.value; $('#glos-lista').innerHTML = listaGlos(rutaActual.startsWith('k-') ? rutaActual.slice(2) : null); return; }
+  if (t.id === 'buscar-ctx') { filtroCtx = t.value; $('#ctx-lista').innerHTML = listaCtx(); return; }
+  const c = t.closest('[data-campo]'); if (!c || c.type === 'checkbox') return;
+  const [id, tipo, k] = c.dataset.campo.split('|');
+  obj(C(id), tipo)[k] = c.value; guardar();
+});
+app.addEventListener('change', e => {
+  const t = e.target;
+  if (t.id === 'rubro') { verRubro = t.value; dibujarTodo(); return; }
+  if (t.type === 'checkbox' && t.dataset.campo) { const [id, tipo, k] = t.dataset.campo.split('|'); obj(C(id), tipo)[k] = t.checked; if (t.checked && !C(id).estado) C(id).estado = 'leyendo'; guardar(); render(true); }
+});
+
+/* ---------- Tutor (Claude) ---------- */
+let SAMPLE = null;
+const TONO = 'Escribí en castellano rioplatense, de vos, con frases cortas y claras, en texto plano sin Markdown (sin asteriscos ni numerales; usá números seguidos de punto para enumerar). No uses estas palabras: habitar, sostener, intención, genuino, autenticidad, resonancia.';
+async function pedir(prompt, out, onFin) {
+  if (!SAMPLE) return;
+  out.innerHTML = '<div class="respuesta" aria-live="polite">Pensando…</div>';
+  const box = out.firstChild;
+  try {
+    const r = await SAMPLE(prompt, { onText: ({ text }) => { box.textContent = text; }, cache: false });
+    box.textContent = r.text; onFin && onFin(r.text);
+  } catch (e) {
+    box.textContent = e && e.code === 'rate_limited' ? 'El tutor está ocupado. Probá de nuevo en un rato.' : e && e.code === 'not_granted' ? 'El tutor no está disponible en esta vista.' : 'No pude conectar con el tutor. Probá de nuevo más tarde.';
+  }
+}
+function tutorDevol(id) {
+  const c = POR_ID[id], st = C(id), txt = ((st.expl || {})[0] || '').trim();
+  const out = $('#devol-out');
+  if (txt.length < 80) { out.innerHTML = '<p class="aviso">Escribí un poco más (al menos tres o cuatro oraciones) para que la devolución sirva.</p>'; return; }
+  const prompt = `Sos tutor o tutora de lectura de «La distinción» de Pierre Bourdieu (Taurus, 1998) para estudiantes de licenciatura en Argentina. Un estudiante escribió una explicación con sus palabras. Dale una devolución formativa, sin nota y sin reescribir su texto ni darle la respuesta armada.
+${TONO}
+Estructura (máximo 200 palabras):
+1. Lo que está bien: uno o dos aciertos concretos de su texto.
+2. Lo que falta o hay que ajustar, según los criterios de abajo. Si confunde un concepto, decilo con claridad y explicá la diferencia en una oración.
+3. Una pregunta para que siga pensando.
+4. Qué páginas releer (usá solo las páginas que figuran abajo).
+
+Capítulo: ${c.numero}, «${c.titulo}» (${pp(c.paginas)}).
+Consigna: ${c.explicalo?.consigna}
+Criterios de una buena explicación: ${(c.explicalo?.criterios || []).join(' / ')}
+Idea fuerza del capítulo (referencia para vos, no la copies): ${c.idea_fuerza}
+Conceptos del capítulo y páginas: ${(c.conceptos || []).map(k => `${k.termino} (${(k.paginas || []).join(', ')})`).join('; ')}
+
+Explicación del estudiante:
+"""${txt.slice(0, 4000)}"""`;
+  pedir(prompt, out, r => { st.devol = r; guardar(); });
+}
+function tutorTrabe(id) {
+  const c = POR_ID[id], txt = ($('#trabe-txt')?.value || '').trim();
+  const out = $('#trabe-out');
+  if (txt.length < 15) { out.innerHTML = '<p class="aviso">Contame un poco más: copiá el fragmento o describí qué no entendés, con la página.</p>'; return; }
+  const prompt = `Sos tutor o tutora de lectura de «La distinción» de Pierre Bourdieu (Taurus, 1998) para estudiantes de licenciatura en Argentina. Un estudiante se trabó con un pasaje del ${c.numero}, «${c.titulo}» (${pp(c.paginas)}). Ayudalo a destrabarlo sin reemplazar la lectura.
+${TONO}
+Estructura (máximo 230 palabras):
+1. Qué dice, en dos o tres oraciones simples.
+2. Cómo está armado: dónde está el verbo principal, contra quién o contra qué idea discute, qué marcan las comillas o las cursivas si las hay.
+3. Qué concepto se juega y cómo se conecta con el capítulo.
+4. Qué buscar al releerlo.
+Si lo que escribió no alcanza para saber de qué pasaje se trata, decilo y pedile el fragmento o la página. No inventes citas del libro.
+
+Para ubicarte, así avanza el capítulo:
+${c.secciones.map(s => `- ${s.titulo} (${pp(Array.isArray(s.paginas) ? s.paginas : [0, 0])}): ${s.que_hace}`).join('\n').slice(0, 6000)}
+
+Lo que escribió el estudiante:
+"""${txt.slice(0, 3000)}"""`;
+  pedir(prompt, out);
+}
+
+/* ---------- Carga ---------- */
+async function cargar() {
+  const msg = $('#cargando');
+  try {
+    const r = await fetch('datos.json');
+    if (!r.ok) throw new Error(r.status);
+    const rd = r.body.getReader(); const partes = []; let n = 0;
+    for (;;) { const { done, value } = await rd.read(); if (done) break; partes.push(value); n += value.length; msg.textContent = `Cargando la guía… ${Math.round(n / 1024)} KB`; }
+    const txt = new TextDecoder().decode(await new Blob(partes).arrayBuffer());
+    const crudo = JSON.parse(txt);
+    // datos.json es una lista de registros, uno por línea: capitulo, concepto, contexto, lectura, graficos, debates
+    if (Array.isArray(crudo)) {
+      D = { capitulos: [], glosario: [], contexto: [], lectura: [], graficos: {}, debates: null };
+      const lista = { capitulo: 'capitulos', concepto: 'glosario', contexto: 'contexto', lectura: 'lectura' };
+      crudo.forEach(({ tipo, ...r }) => { if (lista[tipo]) D[lista[tipo]].push(r); else if (tipo === 'graficos' || tipo === 'debates') D[tipo] = r; });
+    } else D = crudo;
+  } catch (e) { msg.textContent = 'No se pudo cargar la guía. Recargá la página.'; return; }
+  D.capitulos.forEach(c => { POR_ID[c.id] = c; });
+  D.glosario = (D.glosario || []).map(x => ({ ...x, slug: x.slug || slug(x.termino) }));
+  D.glosario.sort((a, b) => normal(a.termino).localeCompare(normal(b.termino)));
+  D.glosario.forEach(x => { GLOS[normal(x.termino)] = x; (x.alias || []).forEach(a => { GLOS[normal(a)] = x; }); });
+  const use = window.claude && window.claude.use;
+  if (!use) DESCARGA = {
+    save: async ({ filename, data }) => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([data], { type: 'text/markdown;charset=utf-8' }));
+      a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    }
+  };
+  render(false);
+  if (use) {
+    use('sample').then(s => { if (s) { SAMPLE = s; document.body.classList.add('con-tutor'); } }).catch(() => { });
+    use('downloads').then(d => { if (d) { DESCARGA = d; if (rutaActual === 'notas') render(true); } }).catch(() => { });
+  }
+}
+cargar();
+}
+</script>
+</body>
+</html>
